@@ -1,4 +1,4 @@
-# Barber Video Editing tool
+# Barber Editing Tool
 
 A standalone local plugin and Python CLI for beat-synced vertical video.
 The default export is 1080×1920, 9:16, 30 fps, H.264/yuv420p with Rec.709 tags.

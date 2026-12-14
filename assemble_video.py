@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Barber Video Editing tool. Standard-library-only FFmpeg renderer."""
+"""Barber Editing Tool. Standard-library-only FFmpeg renderer."""
 import argparse
 import hashlib
 import json

@@ -1,13 +1,15 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "barber-video-editing-tool",
-  "version": "1.0.0",
-  "description": "Barber Video Editing tool. Local beat-synced vertical video assembly using Python and FFmpeg.",
+  "version": "1.0.2",
+  "description": "Barber Editing Tool. Local beat-synced vertical video assembly using Python and FFmpeg.",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Barber Video Editing tool",
-        "shortDescription": "Beat-synced vertical edits"
+        "displayName": "Barber Editing Tool",
+        "shortDescription": "Beat-synced vertical edits",
+        "logo": "./barber-icon.png",
+        "composerIcon": "./barber-icon.png"
       }
     }
   }
