@@ -1,0 +1,62 @@
+{
+  "input_dir": "input_clips",
+  "output_path": "output/final_cut.mp4",
+  "cache_dir": "build/segments",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "mute_clips": true,
+  "audio_file": "media/audio.wav",
+  "fontsize": 72,
+  "transition": {
+    "type": "smoothleft",
+    "duration": 0.067
+  },
+  "cuts": [
+    {
+      "file": "clip-01.mov",
+      "start": 0,
+      "timeline_start": 0,
+      "timeline_end": 2,
+      "caption": "Your opening line",
+      "caption_align": "middle",
+      "caption_y_ratio": 0.3
+    },
+    {
+      "file": "clip-02.mov",
+      "start": 0,
+      "timeline_start": 2,
+      "timeline_end": 2.3,
+      "caption": "Huss",
+      "caption_align": "left",
+      "caption_y_ratio": 0.4
+    },
+    {
+      "file": "clip-03.mov",
+      "start": 0,
+      "timeline_start": 2.3,
+      "timeline_end": 2.6,
+      "caption": "Huss",
+      "caption_align": "middle",
+      "caption_y_ratio": 0.28
+    },
+    {
+      "file": "clip-04.mov",
+      "start": 0,
+      "timeline_start": 2.6,
+      "timeline_end": 2.9,
+      "caption": "Huss",
+      "caption_align": "right",
+      "caption_y_ratio": 0.4
+    },
+    {
+      "file": "clip-05.mov",
+      "start": 0,
+      "timeline_start": 2.9,
+      "timeline_end": 5,
+      "caption": "Your closing line",
+      "caption_align": "middle",
+      "caption_y_ratio": 0.3
+    }
+  ]
+}
